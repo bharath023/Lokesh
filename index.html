@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SEVAGRAHA — One Nation. One Application. Infinite Ways to Do Good.</title>
+    <meta
+      name="description"
+      content="Sevagraha brings verified giving (Sevartha), local livelihoods (Lokartha), and DIGIPIN-precise neighbourhood mapping (LOKATION) together in India's One Nation, One Application platform."
+    />
+    <meta
+      name="keywords"
+      content="donate to verified NGOs India, buy from local artisans, volunteer near me India, one nation one app charity, Sevagraha, Sevartha, Lokartha, LOKATION, DIGIPIN"
+    />
+    <meta property="og:title" content="SEVAGRAHA — Seva + Artha + LOKATION" />
+    <meta
+      property="og:description"
+      content="Discover verified causes, support local artisans and farmers, and connect down to your DIGIPIN neighbourhood grid."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./images/hero-india-drone.jpg" />
+
+    <!-- Fonts: Mukta + Noto Sans (Latin, Devanagari, Kannada, Tamil) + Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data: Organization, MobileApplication, FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "SEVAGRAHA",
+            "description": "India's One Nation, One Application platform uniting verified giving (Sevartha), local commerce (Lokartha), and DIGIPIN-precise neighbourhood mapping (LOKATION).",
+            "url": "https://sevagraha.in"
+          },
+          {
+            "@type": "MobileApplication",
+            "name": "Sevagraha",
+            "operatingSystem": "Android, iOS, Web",
+            "applicationCategory": "SocialNetworkingApplication",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "INR"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Sevagraha?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sevagraha brings Sevartha (verified giving and volunteering), Lokartha (local artisan, farmer, and SHG commerce), and LOKATION (DIGIPIN-precise mapping) into one national application."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is LOKATION and how does DIGIPIN work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LOKATION (spelled with a K) uses India's DIGIPIN digital addressing grid so help, volunteers, and local goods reach the exact doorstep or community courtyard."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FBF8F2] text-[#151D3B] antialiased selection:bg-[#F2A900]/30 selection:text-[#1E2A5A]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

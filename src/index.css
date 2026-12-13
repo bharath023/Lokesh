@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sev-ivory: #FBF8F2;
+    --sev-sand: #F3EDE1;
+    --sev-indigo: #1E2A5A;
+    --sev-indigo-deep: #111838;
+    --sev-saffron: #F2A900;
+    --sev-leaf: #2E8B57;
+    --sev-terracotta: #C85A32;
+    --font-display: 'Mukta', 'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif;
+    --font-body: 'Noto Sans', 'Noto Sans Devanagari', 'Noto Sans Kannada', system-ui, sans-serif;
+    --font-mono: 'Space Grotesk', monospace;
+  }
+
+  html {
+    font-family: var(--font-body);
+    background-color: var(--sev-ivory);
+    color: #151D3B;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-tech {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Subtle modern Indian handloom & rangoli geometric micro-motifs */
+.motif-handloom {
+  background-image:
+    linear-gradient(to right, rgba(30, 42, 90, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(200, 90, 50, 0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.motif-rangoli-subtle {
+  background-image: radial-gradient(rgba(242, 169, 0, 0.14) 1.2px, transparent 1.2px),
+    radial-gradient(rgba(30, 42, 90, 0.08) 1.2px, transparent 1.2px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Editorial warm cards & tactile shadows */
+.ivory-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(30, 42, 90, 0.1);
+  box-shadow: 0 18px 40px -22px rgba(30, 42, 90, 0.18);
+}
+
+.dark-indigo-card {
+  background: linear-gradient(155deg, rgba(30, 42, 90, 0.94), rgba(15, 22, 54, 0.97));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 54px -20px rgba(15, 22, 54, 0.55);
+}
+
+/* Magnetic CTA hover polish */
+.magnetic-btn {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, background-color 0.2s ease;
+}
+.magnetic-btn:hover {
+  transform: translateY(-2px);
+}
+.magnetic-btn:active {
+  transform: translateY(0px) scale(0.98);
+}
+
+@keyframes ripple-pulse {
+  0% { transform: scale(0.92); opacity: 0.75; }
+  70% { transform: scale(1.65); opacity: 0; }
+  100% { transform: scale(1.65); opacity: 0; }
+}
+
+.donation-ripple {
+  animation: ripple-pulse 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Clean editorial scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #F3EDE1;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #1E2A5A, #C85A32);
+  border-radius: 9999px;
+}
